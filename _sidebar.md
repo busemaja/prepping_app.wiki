@@ -4,15 +4,15 @@
 
 #### Dokumentation
 
-- [Projektvision](/Projektvision)
-- [Kravspecifikation](/Kravspecifikation)
-- [Arkitektur och systemdesign](/Arkitektur)
-- [Risklista](/Risklista)
-- [Product backlog](/Product-backlog)
+- [Projektvision](busemaja/prepping_app/wiki/Projektvision)
+- [Kravspecifikation](busemaja/prepping_app/wiki/Kravspecifikation)
+- [Arkitektur och systemdesign](busemaja/prepping_app/wiki/Arkitektur)
+- [Risklista](busemaja/prepping_app/wiki/Risklista)
+- [Product backlog](busemaja/prepping_app/wiki/Product-backlog)
 
 #### Testning
 
-- [Testspecifikation](/Testspecifikation)
+- [Testspecifikation](Testspecifikation)
 - [Testrapport 1](/Testrapport-1)
 - [Testrapport 2](/Testrapport-2)
 - [Testrapport 3](/Testrapport-3)
