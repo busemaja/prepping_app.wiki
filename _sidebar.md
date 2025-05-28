@@ -9,16 +9,7 @@
 - [Arkitektur och systemdesign](Arkitektur)
 - [Risklista](Risklista)
 - [Product backlog](Product-backlog)
-
-#### Testning
-
 - [Testspecifikation](Testspecifikation)
-- [Testrapport 1](Testrapport-1)
-- [Testrapport 2](Testrapport-2)
-- [Testrapport 3](Testrapport-3)
-- [Testrapport 4](Testrapport-4)
-- [Testrapport 5](Testrapport-5)
-
 
 ### Applikationen
 
