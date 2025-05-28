@@ -23,7 +23,7 @@ Levererad produkt kommer även att testas med hjälp av kurskamrater och familj/
 | TC-11  | Säker hantering av användaruppgifter    | NFR-8       |
 
 
-<!-- Länk till [kravdetaljer](https://gitlab.lnu.se/1dv613/student/mj225er/project/-/wikis/Dokument/Kravspecifikation).   -->
+Länk till [kravdetaljer](Kravspecifikation).  
 
 ## Manuell testning
 
@@ -35,10 +35,10 @@ Matris för att visa resultat av de manuella testerna (uppdateras kontinuerligt)
 | TC-1.1.2 | FR-1.1, FR-1.2, FR-1.3  | ✅      |           |
 | TC-1.2   | FR-2.1, FR-2.2          | ✅      |           |
 | TC-2.1   | FR-3                    | ✅      |           |
-| TC-2.2   | FR-3.1                  |         | Inte skriven än          |
-| TC-2.3   | FR-3.2                  |         | Inte skriven än          |
+| TC-2.2   | FR-3.1                  | ✅      |           |
+| TC-2.3   | FR-3.2                  | ✅      |           |
 | TC-3.1   | FR-4                    | ✅      |           |
-| TC-3.2   | FR-4.1                  |         |           |
+| TC-3.2   | FR-4.1                  | ✅      |           |
 | TC-4     | FR-5.1, FR-5.2          | ✅      |           |
 | TC-5.1.1 | NFR-1                   | ✅      |           |
 | TC-5.1.2 | NFR-1                   | ✅      |           |
@@ -49,14 +49,10 @@ Matris för att visa resultat av de manuella testerna (uppdateras kontinuerligt)
 | TC-7     | NFR-5                   |         |           |
 | TC-8.1   | NFR-2                   | ✅      |           |
 | TC-8.2   | NFR-4                   | ✅      |           |
-| TC-9     | NFR-6                   |         |           |
-| TC-10    | NFR-7                   |         |           |
+| TC-9     | NFR-6                   | ✅      |           |
+| TC-10    | NFR-7                   | ✅      |           |
 | TC-11    | FR-4.2                  | ✅      |           |
 
-<!-- 
-FR-3.1: Checklistor ska innehålla på förhand inlagda poster relaterade till var och en av kriskategorierna på sidan.
-FR-3.2: Databasen ska vara strukturerad så att alla användare har 1 checklista per kriskategori kopplade till sitt konto.
- -->
 
 ## Automatisk testning
 
@@ -124,6 +120,55 @@ Matris för att visa resultat av de automatiska testerna (uppdateras kontinuerli
 **Förväntat resultat:**
 - Sidan laddas om och checkrutan för *Brandvarnare* i checklistan *Brand* är nu tom.  
 
+---
+
+#### TC-2.2: Checklistorna innehåller ett flertal poster relaterade till respektive kriskategori
+**Syfte:** Checklistorna ska innehålla på förhand inlagda poster relaterade till var och en av kriskategorierna på sidan.  
+**Förutsättningar:** Användaren är inloggad och befinner sig på sin dashboard.  
+
+**2.2 Utförande:**
+1. Kontrollera att följande poster finns under checklistan *Brand*:  
+  - Brandsläckare
+  - Brandfilt
+  - Brandvarnare
+  - Första hjälpen kit
+
+2. Kontrollera att följande poster finns under checklistan *Översvämning*:  
+  - Vattentät förvaring för småelektronik
+  - Dricksvatten
+  - Gummistövlar och regnkläder
+  - Sandsäckar eller vattenbarriärer om möjligt och nödvändigt
+
+3. Kontrollera att följande poster finns under checklistan *Strömavbrott*:  
+  - Ficklampa
+  - Radio med batteri eller vev
+  - Ljus och säkra behållare
+  - Tändstickor eller tändare
+
+4. Kontrollera att följande poster finns under checklistan *Storm*:  
+  - Säkra lösa föremål utomhus
+  - Vatten för dryck och hygien
+  - Filtar eller varma kläder
+  - Kunskap om hur du bryter strömmen hemma
+
+**Förväntat resultat:**
+- Alla poster finns med under respektive lista.  
+
+---
+
+#### TC-2.3: Alla användare har 1 checklista per kriskategori kopplade till sitt konto.
+**Syfte:** Kontrollera att inloggade användare har 1 checklista per kriskategori på sin sida.  
+**Förutsättningar:** Användaren har ett konto och har loggat in.  
+
+**2.3 Utförande:**
+1. Kontrollera att det på sidan visas 4 checklistor med namnen:  
+  - *Brand*
+  - *Översvämning*
+  - *Strömavbrott*
+  - *Storm*
+
+**Förväntat resultat:**
+- Checklistorna visas på sidan.  
 
 ---
 
@@ -290,15 +335,15 @@ Matris för att visa resultat av de automatiska testerna (uppdateras kontinuerli
 ---
 
 ### TC-10 Korrekt information
-**Syfte:** Kontrollera att texten överensstämmer med officiella källor (t.ex. MSB).  
-**Förutsättningar:** Har tillgång till aktuell MSB-information.  
+**Syfte:** Kontrollera att texten överensstämmer med officiella källor (t.ex. Krisinformation.se).  
+**Förutsättningar:** Har tillgång till aktuell Krisinformation.se-information.  
 
 **Utförande:**
-1. Läs sidan "Översvämning".  
-2. Jämför innehållet med motsvarande information på msb.se.  
+1. Läs sidan *Förbered dig - Översvämning*.  
+2. Jämför innehållet med motsvarande information på krisinformation.se.  
 
 **Förväntat resultat:**
-- Innehållet är korrekt och aktuellt jämfört med MSB.  
+- Innehållet är korrekt och aktuellt jämfört med krisinformation.  
 
 ---
 
