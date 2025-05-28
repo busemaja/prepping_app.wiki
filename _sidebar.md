@@ -23,5 +23,5 @@
 ### Applikationen
 
 - [Källkod](K%C3%A4llkod)
-- [Körbar version av applikationen](K%C3%B6rbar)
+- [Körbar version av applikationen](K%C3%B6rbar-version)
 - [Demonstrationsfilm](Demonstrationsfilm)
